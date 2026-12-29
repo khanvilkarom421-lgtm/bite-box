@@ -1,0 +1,70 @@
+
+.navbar
+{
+    
+    background-color: black;
+    /* border: 5px solid green; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 2%;
+    padding-right: 76%;
+    
+}
+
+.nav-text 
+{
+    font-size: 25px;
+    color: white;
+    font-weight: bolder;
+}
+
+.nav-item a 
+{
+/* border: 2px solid blue;  */
+ color: antiquewhite;
+ font-size: 20px;
+}
+
+.nav-item
+{
+    display: flex;
+    gap: 15px;
+}
+
+.nav-item a:hover 
+{
+    color: yellow;
+}
+    
+.nav
+{
+height: 100px;
+width: 100%;
+background-color: black;
+border: 5px solid black;
+display: flex;
+margin-top: 2%;
+align-items: center;
+padding-left: 2%;
+}  
+
+.nav-2
+{
+    display: flex;
+    gap: 15px;
+    padding-left: 5%;
+}
+
+.nav-1 > p 
+{
+    font-size: 25px;
+    color: white;
+    font-weight: bold;
+}
+
+.nav-2 > a 
+{
+    font-size: 20px;
+    color: white;
+}
